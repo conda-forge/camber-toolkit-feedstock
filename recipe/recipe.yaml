@@ -1,6 +1,6 @@
 context:
   name: camber-toolkit
-  version: "0.112.0"
+  version: "0.114.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name|replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 93bed489298d9c3c19678e94d06699f43f93df4fea7b43033fae417189658443
+  sha256: 8b0307872b67e0634c8147b5de2e1a8f26df4b761ff60cdeac911e78bacd0fae
 
 build:
   noarch: python
